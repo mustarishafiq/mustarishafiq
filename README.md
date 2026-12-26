@@ -50,7 +50,7 @@ Laravel, React, Telegram, Docker
 
 <a href="https://github.com/mustarishafiq/bahagibil"><img src="assets/bahagibil.png" alt="BahagiBil on a computer and a phone: each friend's food is marked in their own colour on the receipt, next to what each person owes" width="100%"></a>
 
-- Reads receipts for free on its own server, checks that the lines add up to the printed total, and [asks AI only when they do not](https://github.com/mustarishafiq/bahagibil#when-ai-is-used)
+- Tries a free reading on its own server first, accepts it only if the lines add up to the printed total, and [otherwise asks AI](https://github.com/mustarishafiq/bahagibil#when-ai-is-used)
 - Shares are divided in whole sen and always add up to the bill, tested on 3,000 random bills
 
 Laravel, React, Tesseract, SQLite, Docker
