@@ -44,6 +44,17 @@ Laravel, React, TypeScript, PostgreSQL, Docker
 
 Laravel, React, Telegram, Docker
 
+## [BahagiBil](https://github.com/mustarishafiq/bahagibil)
+
+**Split a restaurant bill from one photo.** Send one link, and friends tap what they had. Everyone sees their share, with service charge and tax included. No app or account, in English and Malay.
+
+<a href="https://github.com/mustarishafiq/bahagibil"><img src="assets/bahagibil.png" alt="BahagiBil on a computer and a phone: each friend's food is marked in their own colour on the receipt, next to what each person owes" width="100%"></a>
+
+- Reads receipts for free on its own server, checks that the lines add up to the printed total, and [asks AI only when they do not](https://github.com/mustarishafiq/bahagibil#when-ai-is-used)
+- Shares are divided in whole sen and always add up to the bill, tested on 3,000 random bills
+
+Laravel, React, Tesseract, SQLite, Docker
+
 ## Also
 
 - [**DevOps final project**](https://github.com/mustarishafiq/devops-bootcamp-project): AWS infrastructure as code, deployed without opening SSH, with monitoring. Terraform, Ansible, GitHub Actions, Prometheus, Grafana.
