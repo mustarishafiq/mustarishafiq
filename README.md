@@ -40,7 +40,7 @@ Laravel, React, TypeScript, PostgreSQL, Docker
 <a href="https://github.com/mustarishafiq/keepslip"><img src="assets/keepslip.jpg" alt="Keepslip on a computer and a phone, showing warranties that end soon" width="100%"></a>
 
 - Date, currency and total were right or flagged on [all 24 invented test receipts from 21 countries](https://github.com/mustarishafiq/keepslip/blob/main/docs/reading-test.md)
-- The demo runs offline with one Docker command
+- The demo needs no account or API key, and starts with one Docker command
 
 Laravel, React, Telegram, Docker
 
