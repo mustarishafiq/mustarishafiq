@@ -11,6 +11,8 @@ Senior IT Executive in Malaysia. I lead and manage more than 20 deployed systems
 
 [mustari.my](https://mustari.my) · [LinkedIn](https://www.linkedin.com/in/mustarishafiq)
 
+<a href="https://ko-fi.com/mustarishafiq"><img src="assets/ko-fi.png" alt="Support on Ko-fi" width="160"></a>
+
 ## [MCP Gateway](https://github.com/mustarishafiq/mcp-gateway)
 
 **Turn any HTTP API into tools an AI app can use.** Import an API, choose which endpoints the AI may call, and connect Claude, ChatGPT or Cursor. The original system does not change.
