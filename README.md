@@ -57,6 +57,17 @@ Laravel, React, Telegram, Docker
 
 Laravel, React, Tesseract, SQLite, Docker
 
+## [AlatPinjam](https://github.com/mustarishafiq/alatpinjam)
+
+**Know who has each tool, where it is, and when it is due back.** People scan a tool when they borrow it, hand it over or bring it back. The first page shows what is out and who is late. In English and Malay.
+
+<a href="https://github.com/mustarishafiq/alatpinjam"><img src="assets/alatpinjam.jpg" alt="AlatPinjam on a computer and a phone: six tools out and one late on a map, and a hammer's page showing who has it" width="100%"></a>
+
+- Opens a tool by QR code, NFC, factory barcode or its engraved code, so a lost tag does not lose the record
+- Tool kits, bookings, service schedules, stock audits and a store tablet, with reminders by email and WhatsApp
+
+Laravel, SQLite, MariaDB, PostgreSQL, Leaflet
+
 ## Also
 
 - [**DevOps final project**](https://github.com/mustarishafiq/devops-bootcamp-project): AWS infrastructure as code, deployed without opening SSH, with monitoring. Terraform, Ansible, GitHub Actions, Prometheus, Grafana.
