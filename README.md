@@ -54,6 +54,7 @@ TypeScript, Node.js, React, PostgreSQL
 
 - Works with the official WhatsApp API, numbers linked by QR code, Gmail, Microsoft 365 and other mailboxes
 - A complaint can become a ticket with an owner and a priority, opened by hand or by a rule
+- The code is [on GitHub](https://github.com/mustarishafiq/sahut)
 
 Laravel, React, TypeScript, Tailwind CSS
 
