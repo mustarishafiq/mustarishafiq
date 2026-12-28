@@ -35,6 +35,28 @@ TypeScript, Node.js, Express, PostgreSQL, Docker
 
 Laravel, React, TypeScript, PostgreSQL, Docker
 
+## [Selaras](https://github.com/mustarishafiq/selaras)
+
+**Project management that every team can use, not only developers.** Start from a template for IT, marketing, finance, HR, support or operations, then change the statuses, fields and approvals without code. In English and Malay.
+
+<a href="https://github.com/mustarishafiq/selaras"><img src="assets/selaras.jpg" alt="Selaras on a computer and a phone: a project board with cards grouped by status" width="100%"></a>
+
+- Weekends, public holidays and linked tasks are counted when a date moves
+- An AI assistant turns a plan or meeting notes into tasks, and adds nothing until you have reviewed the draft
+
+TypeScript, Node.js, React, PostgreSQL
+
+## [Sahut](https://mustari.my/sahut)
+
+**One inbox for every WhatsApp number and mailbox a business has.** The team sees who is waiting, who is answering and what was promised. In English and Malay.
+
+<a href="https://mustari.my/sahut"><img src="assets/sahut.jpg" alt="Sahut on a computer and a phone: a customer's chat with a private team note, and a list of customers waiting for an answer" width="100%"></a>
+
+- Works with the official WhatsApp API, numbers linked by QR code, Gmail, Microsoft 365 and other mailboxes
+- A complaint can become a ticket with an owner and a priority, opened by hand or by a rule
+
+Laravel, React, TypeScript, Tailwind CSS
+
 ## [Keepslip](https://github.com/mustarishafiq/keepslip)
 
 **Snap a receipt, find it later, get reminded before the warranty ends.** Send a photo to your own Telegram bot. It reads the receipt and asks you to check before saving.
