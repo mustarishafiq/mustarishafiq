@@ -31,6 +31,7 @@ TypeScript, Node.js, Express, PostgreSQL, Docker
 <a href="https://github.com/mustarishafiq/docknet"><img src="assets/docknet.gif" alt="DockNet: a lorry is weighed in with its load, then out empty, and the ticket shows the net weight" width="100%"></a>
 
 - Works out the weight of the prime mover, each container and the goods from the differences between weighings
+- Asks before saving when a lorry's empty weight is far from its usual one
 - I have handled more than 50 weighbridges of several brands, for three clients
 
 Node.js, SQLite, JavaScript
