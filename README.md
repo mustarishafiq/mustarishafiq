@@ -44,7 +44,7 @@ Node.js, SQLite, JavaScript
 
 **Find out who paid which invoice.** It matches bank payments to unpaid invoices, explains every match, and learns from each confirmation.
 
-<a href="https://github.com/mustarishafiq/padanbank"><img src="assets/padanbank.png" alt="PadanBank dashboard: money received, split into confirmed, certain, in approval, to review and no match" width="100%"></a>
+<a href="https://github.com/mustarishafiq/padanbank"><img src="assets/padanbank.gif" alt="PadanBank: 27 certain matches are confirmed together, then one is checked with the reasons behind it" width="100%"></a>
 
 - All 1,402 payments it marked as certain were correct, in a [benchmark of 3,866 synthetic payments](https://github.com/mustarishafiq/padanbank#accuracy)
 - PostgreSQL row-level security keeps each company's data apart
@@ -55,7 +55,7 @@ Laravel, React, TypeScript, PostgreSQL, Docker
 
 **Project management that every team can use, not only developers.** Start from a template for IT, marketing, finance, HR, support or operations, then change the statuses, fields and approvals without code. In English and Malay.
 
-<a href="https://github.com/mustarishafiq/selaras"><img src="assets/selaras.jpg" alt="Selaras on a computer and a phone: a project board with cards grouped by status" width="100%"></a>
+<a href="https://github.com/mustarishafiq/selaras"><img src="assets/selaras.gif" alt="Selaras: a request is approved, a card is dragged to Testing, and the timeline and the monitor page follow" width="100%"></a>
 
 - Weekends, public holidays and linked tasks are counted when a date moves
 - An AI assistant turns a plan or meeting notes into tasks, and adds nothing until you have reviewed the draft
@@ -66,7 +66,7 @@ TypeScript, Node.js, React, PostgreSQL
 
 **One inbox for every WhatsApp number and mailbox a business has.** The team sees who is waiting, who is answering and what was promised. In English and Malay.
 
-<a href="https://mustari.my/sahut"><img src="assets/sahut.jpg" alt="Sahut on a computer and a phone: a customer's chat with a private team note, and a list of customers waiting for an answer" width="100%"></a>
+<a href="https://mustari.my/sahut"><img src="assets/sahut.gif" alt="Sahut: a waiting customer gets an answer and writes back, then the live page shows every conversation" width="100%"></a>
 
 - Works with the official WhatsApp API, numbers linked by QR code, Gmail, Microsoft 365 and other mailboxes
 - A complaint can become a ticket with an owner and a priority, opened by hand or by a rule
@@ -78,7 +78,7 @@ Laravel, React, TypeScript, Tailwind CSS
 
 **Snap a receipt, find it later, get reminded before the warranty ends.** Send a photo to your own Telegram bot. It reads the receipt and asks you to check before saving.
 
-<a href="https://github.com/mustarishafiq/keepslip"><img src="assets/keepslip.jpg" alt="Keepslip on a computer and a phone, showing warranties that end soon" width="100%"></a>
+<a href="https://github.com/mustarishafiq/keepslip"><img src="assets/keepslip.gif" alt="Keepslip: a receipt is read from its photo, gets a two-year warranty, and joins the list of warranties" width="100%"></a>
 
 - Date, currency and total were right or flagged on [all 24 invented test receipts from 21 countries](https://github.com/mustarishafiq/keepslip/blob/main/docs/reading-test.md)
 - The demo needs no account or API key, and starts with one Docker command
@@ -89,7 +89,7 @@ Laravel, React, Telegram, Docker
 
 **Split a restaurant bill from one photo.** Send one link, and friends tap what they had. Everyone sees their share, with service charge and tax included. No app or account, in English and Malay.
 
-<a href="https://github.com/mustarishafiq/bahagibil"><img src="assets/bahagibil.png" alt="BahagiBil on a computer and a phone: each friend's food is marked in their own colour on the receipt, next to what each person owes" width="100%"></a>
+<a href="https://github.com/mustarishafiq/bahagibil"><img src="assets/bahagibil.gif" alt="BahagiBil: a receipt becomes a shared bill, three friends tap what they had, and each share adds up" width="100%"></a>
 
 - Tries a free reading on its own server first, accepts it only if the lines add up to the printed total, and [otherwise asks AI](https://github.com/mustarishafiq/bahagibil#when-ai-is-used)
 - Shares are divided in whole sen and always add up to the bill, tested on 3,000 random bills
@@ -100,7 +100,7 @@ Laravel, React, Tesseract, SQLite, Docker
 
 **Know who has each tool, where it is, and when it is due back.** People scan a tool when they borrow it, hand it over or bring it back. The first page shows what is out and who is late. In English and Malay.
 
-<a href="https://github.com/mustarishafiq/alatpinjam"><img src="assets/alatpinjam.jpg" alt="AlatPinjam on a computer and a phone: six tools out and one late on a map, and a hammer's page showing who has it" width="100%"></a>
+<a href="https://github.com/mustarishafiq/alatpinjam"><img src="assets/alatpinjam.gif" alt="AlatPinjam: a hammer is borrowed for a site, then shows on the map and in the activity feed" width="100%"></a>
 
 - Opens a tool by QR code, NFC, factory barcode or its engraved code, so a lost tag does not lose the record
 - Tool kits, bookings, service schedules, stock audits and a store tablet, with reminders by email and WhatsApp
@@ -112,4 +112,4 @@ Laravel, SQLite, MariaDB, PostgreSQL, Leaflet
 - [**DevOps final project**](https://github.com/mustarishafiq/devops-bootcamp-project): AWS infrastructure as code, deployed without opening SSH, with monitoring. Terraform, Ansible, GitHub Actions, Prometheus, Grafana.
 - [**mustari.my**](https://github.com/mustarishafiq/mustari.my): my website, with a 3D bridge. Next.js, TypeScript, Three.js.
 
-*The names and figures in these screenshots are sample data.*
+*The names and figures in these recordings are sample data.*
