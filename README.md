@@ -24,6 +24,17 @@ Senior IT Executive in Malaysia. I lead and manage more than 20 deployed systems
 
 TypeScript, Node.js, Express, PostgreSQL, Docker
 
+## [DockNet](https://github.com/mustarishafiq/docknet)
+
+**Weigh lorries in and out, and know what the goods weigh.** It reads the weighbridge indicator, waits until the weight is steady, then saves it. In English and Malay.
+
+<a href="https://github.com/mustarishafiq/docknet"><img src="assets/docknet.gif" alt="DockNet: a lorry is weighed in with its load, then out empty, and the ticket shows the net weight" width="100%"></a>
+
+- Works out the weight of the prime mover, each container and the goods from the differences between weighings
+- I have handled more than 50 weighbridges of several brands, for three clients
+
+Node.js, SQLite, JavaScript
+
 ## [PadanBank](https://github.com/mustarishafiq/padanbank)
 
 **Find out who paid which invoice.** It matches bank payments to unpaid invoices, explains every match, and learns from each confirmation.
