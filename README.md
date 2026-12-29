@@ -33,7 +33,7 @@ TypeScript, Node.js, Express, PostgreSQL, Docker
 - Works out the weight of the prime mover, each container and the goods from the differences between weighings
 - Asks before saving when a lorry's empty weight is far from its usual one
 - Calls lorries by number, follows each order, and makes invoices from the tickets
-- Sends sales invoices to MyInvois as e-invoices, and shows LHDN's answer
+- Sends e-invoices to MyInvois: sales, credit notes, self-billed and one combined invoice a month
 - Shows several sites on one page at the head office, and each site keeps weighing without internet
 - Works with cameras, lights, a barrier and an outdoor screen, on more than one weighbridge
 - I have handled more than 50 weighbridges of several brands, for three clients
