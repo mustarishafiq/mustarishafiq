@@ -34,6 +34,9 @@ TypeScript, Node.js, Express, PostgreSQL, Docker
 - Asks before saving when a lorry's empty weight is far from its usual one
 - Weighs a regular lorry once, with the empty weight it already has, and takes off moisture, dirt or packaging
 - Calls lorries by number, follows each order, makes invoices from the tickets and records part payments with a receipt
+- Shows who owes you and since when, and exports invoices to SQL Account, AutoCount, Xero and QuickBooks
+- Lets drivers weigh themselves on a touch screen, and gives each customer a private page
+- Sends slips, invoices and statements on WhatsApp by itself
 - Reminds you before road tax, PUSPAKOM, driving licences and calibration certificates expire
 - Sends e-invoices to MyInvois: sales, self-billed purchases, credit, debit and refund notes, and one combined invoice a month
 - Shows several sites on one page at the head office, and each site keeps weighing without internet
