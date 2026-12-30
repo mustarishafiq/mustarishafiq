@@ -32,7 +32,9 @@ TypeScript, Node.js, Express, PostgreSQL, Docker
 
 - Works out the weight of the prime mover, each container and the goods from the differences between weighings
 - Asks before saving when a lorry's empty weight is far from its usual one
-- Calls lorries by number, follows each order, and makes invoices from the tickets
+- Weighs a regular lorry once, with the empty weight it already has, and takes off moisture, dirt or packaging
+- Calls lorries by number, follows each order, makes invoices from the tickets and records part payments with a receipt
+- Reminds you before road tax, PUSPAKOM, driving licences and calibration certificates expire
 - Sends e-invoices to MyInvois: sales, self-billed purchases, credit, debit and refund notes, and one combined invoice a month
 - Shows several sites on one page at the head office, and each site keeps weighing without internet
 - Works with cameras, lights, a barrier and an outdoor screen, on more than one weighbridge
