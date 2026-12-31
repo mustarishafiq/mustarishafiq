@@ -45,6 +45,20 @@ TypeScript, Node.js, Express, PostgreSQL, Docker
 
 Node.js, SQLite, JavaScript
 
+## [Asetra](https://github.com/mustarishafiq/asetra)
+
+**Know who has every laptop, licence and box of pens in the office.** Staff ask for what they need, the right people approve it, and every handover is recorded. In English and Malay.
+
+<a href="https://github.com/mustarishafiq/asetra"><img src="assets/asetra.gif" alt="Asetra: a request is approved, a laptop is handed to a colleague, then the report shows what the office spent" width="100%"></a>
+
+- Approval can be on or off for devices, licences, stationery and stock transfers, with up to four steps or only above an amount
+- Licence keys are encrypted, and each time someone opens one it is recorded
+- Each branch keeps its own stationery stock, with a buying list and transfers between branches
+- Reports show spending, what devices are worth now, seats nobody uses and repair costs
+- One installation serves many companies, each on its own plan, with five Malaysian payment gateways to choose from
+
+Laravel, SQLite, MySQL
+
 ## [PadanBank](https://github.com/mustarishafiq/padanbank)
 
 **Find out who paid which invoice.** It matches bank payments to unpaid invoices, explains every match, and learns from each confirmation.
